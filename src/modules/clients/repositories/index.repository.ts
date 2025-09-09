@@ -1,0 +1,5 @@
+export { CreateClientRepository } from './create.repository'
+export { DeleteClientRepository } from './delete.repository'
+export { RetrieveClientRepository } from './retrieve.repository'
+export { RetrieveAllClientRepository } from './retrieve-all.repository'
+export { UpdateClientRepository } from './update.repository'

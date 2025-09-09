@@ -1,0 +1,5 @@
+export { createClientController } from './create.controller'
+export { deleteClientController } from './delete.controller'
+export { retrieveClientController } from './retrieve.controller'
+export { retrieveAllClientController } from './retrieve-all.controller'
+export { updateClientController } from './update.controller'
